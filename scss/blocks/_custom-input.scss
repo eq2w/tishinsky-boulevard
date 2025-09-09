@@ -1,0 +1,36 @@
+.custom-input {
+  position: relative;
+  $root: &;
+
+  &--invalid & {
+    &__error {
+      opacity: 1;
+    }
+  }
+
+  &__field {
+    border: 1px solid transparent;
+    background-color: rgba($color-jaguar, .05);
+    border-radius: 200px;
+    font-size: 17px;
+    line-height: 1.5;
+    padding: 15px 20px;
+    width: 100%;
+    outline: none;
+
+    &::placeholder {
+      color: rgba($color-jaguar, 0.3);
+    }
+  }
+
+  &__error {
+    color: $color-orange-red;
+    font-size: 13px;
+    line-height: 16px;
+    position: absolute;
+    top: 60px;
+    left: 20px;
+    opacity: 0;
+    transition: opacity $transition-300;
+  }
+}
